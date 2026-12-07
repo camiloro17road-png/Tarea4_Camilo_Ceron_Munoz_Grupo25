@@ -9,7 +9,7 @@ st.markdown("Análisis interactivo de contaminantes atmosféricos por departamen
 
 @st.cache_data
 def cargar_datos():
-    df = pd.read_csv("datos.csv")
+    df = pd.read_csv("https://www.datos.gov.co/resource/kekd-7v7h.csv")
     df["latitud"] = pd.to_numeric(df["latitud"], errors="coerce")
     df["longitud"] = pd.to_numeric(df["longitud"], errors="coerce")
     df["promedio"] = pd.to_numeric(df["promedio"], errors="coerce")
