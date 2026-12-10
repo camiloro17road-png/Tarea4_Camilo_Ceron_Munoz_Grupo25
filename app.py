@@ -134,7 +134,7 @@ st.header("Visualización de los principales hallazgos")
 st.subheader("Gráfico 1. Presencia de contaminantes atmosféricos")
 
 # Reemplazar por el nombre real de la columna
-frecuencia = df["contaminante"].value_counts()
+frecuencia = df["variable"].value_counts()
 st.bar_chart(frecuencia)
 
 st.subheader("Gráfico 2. Comparación de las mediciones")
