@@ -100,3 +100,49 @@ else:
 # --- TABLA DE DATOS ---
 with st.expander("Ver tabla de datos filtrados"):
     st.dataframe(df_filtrado.head(100), use_container_width=True)
+# =============================================================
+# COMPONENTE 2: NARRATIVA ANALÍTICA  para audiencia no técnica
+# =============================================================
+
+st.markdown("---")
+st.title("Componente 2. Narrativa analítica")
+st.write("Análisis de la calidad del aire en Colombia")
+
+st.header("1. ¿Qué analicé?")
+st.write("""
+Se revisó información sobre la calidad del aire en Colombia, tomada de los registros disponibles del IDEAM. Los datos incluyen mediciones de distintos contaminantes atmosféricos en varias ubicaciones. El análisis se realizó con el fin de reconocer cuáles contaminantes tienen mayor presencia y establecer semejanzas entre las mediciones, para conocer mejor las condiciones de la calidad del aire.
+""")
+st.header("2. ¿Qué encontré?")
+st.write("""
+Los hallazgos indican que el PM10 se encuentra entre los contaminantes más frecuentes en los datos estudiados. Asimismo, se identificó que algunas mediciones tienen resultados bastante parecidos. Se observó que los valores promedio y la mediana presentan resultados muy parecidos en los registros analizados.
+""")
+st.header("3. ¿Qué significa?")
+st.write("""
+Los resultados obtenidos destacan la necesidad de mantener especial atención al PM10 durante el control de la calidad del aire. Asimismo, la similitud entre algunas mediciones demuestra que ciertos indicadores presentan comportamientos parecidos en los datos analizados. Esto permite comprender mejor la información, interpretar los resultados e identificar los aspectos que necesitan mayor control y seguimiento ambiental.
+""")
+st.header("4. ¿Qué se recomendaría?")
+st.write("""
+Se sugiere mejorar el control de los niveles de PM10, conservar actualizada la información sobre la calidad del aire y desarrollar revisiones frecuentes en los diferentes puntos de monitoreo. De igual manera, es importante mostrar los resultados a través de gráficos e informes fáciles de interpretar. Por último, se propone aprovechar estos datos para apoyar la implementación de medidas preventivas y acciones encaminadas al control y mejoramiento de las condiciones ambientales.
+""")
+# =====================================
+# VISUALIZACIONES
+# =====================================
+
+st.markdown("---")
+st.header("Visualización de los principales hallazgos")
+
+st.subheader("Gráfico 1. Presencia de contaminantes atmosféricos")
+
+# Reemplazar por el nombre real de la columna
+frecuencia = df["contaminante"].value_counts()
+st.bar_chart(frecuencia)
+
+st.subheader("Gráfico 2. Comparación de las mediciones")
+
+# Reemplazar por los nombres reales de las columnas
+st.scatter_chart(
+    df,
+    x="promedio",
+    y="mediana"
+)
+
