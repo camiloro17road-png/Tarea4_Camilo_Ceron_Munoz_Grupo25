@@ -4,7 +4,7 @@ import plotly.express as px
 
 st.set_page_config(page_title="Dashboard Calidad del Aire - Colombia", layout="wide")
 
-st.title("🌬️ Dashboard de Calidad del Aire en Colombia (SISAIRE)")
+st.title("Análisis de la calidad del aire en Colombia")
 st.markdown("Análisis interactivo de contaminantes atmosféricos por departamento, municipio y año.")
 
 @st.cache_data
